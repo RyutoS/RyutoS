@@ -1,0 +1,137 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230">
+  <defs>
+    <linearGradient id="frame" x2="0" y2="1">
+      <stop stop-color="#51545a"/>
+      <stop offset=".5" stop-color="#292b2e"/>
+      <stop offset="1" stop-color="#161719"/>
+    </linearGradient>
+
+    <linearGradient id="bar" x2="0" y2="1">
+      <stop stop-color="#5b5e63"/>
+      <stop offset=".48" stop-color="#383a3e"/>
+      <stop offset=".5" stop-color="#27292c"/>
+      <stop offset="1" stop-color="#18191b"/>
+    </linearGradient>
+
+    <linearGradient id="main" x2="0" y2="1">
+      <stop stop-color="#141517"/>
+      <stop offset="1" stop-color="#292b2e"/>
+    </linearGradient>
+
+    <linearGradient id="icon" x2="0" y2="1">
+      <stop stop-color="#7c8289"/>
+      <stop offset=".45" stop-color="#3a4149"/>
+      <stop offset=".46" stop-color="#242a31"/>
+      <stop offset="1" stop-color="#14171b"/>
+    </linearGradient>
+
+    <linearGradient id="screen" x2=".9" y2="1">
+      <stop stop-color="#8daec7"/>
+      <stop offset=".5" stop-color="#39566d"/>
+      <stop offset="1" stop-color="#1d2c38"/>
+    </linearGradient>
+
+    <linearGradient id="text" x2="0" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#b1b5ba"/>
+    </linearGradient>
+  </defs>
+
+  <g font-family="Segoe UI, Tahoma, Arial, sans-serif">
+
+    <!-- Outer frame -->
+    <rect x="1" y="1" width="898" height="228" rx="5"
+      fill="url(#frame)" stroke="#777b80"/>
+
+    <rect x="3" y="3" width="894" height="224" rx="3"
+      fill="#151618" stroke="#090a0a"/>
+
+    <!-- Title bar -->
+    <rect x="4" y="4" width="892" height="32" rx="2"
+      fill="url(#bar)"/>
+
+    <path d="M4 5 H895" stroke="#a0a3a7" opacity=".5"/>
+    <path d="M4 36 H896" stroke="#686b70"/>
+
+    <rect x="14" y="12" width="16" height="12" rx="1"
+      fill="#9ba8b6" stroke="#d3d8de"/>
+
+    <rect x="16" y="14" width="12" height="8"
+      fill="#31495d"/>
+
+    <path d="M22 24 V27 M17 27 H27"
+      stroke="#b9bfc5"/>
+
+    <text x="39" y="24" font-size="13" fill="#e8e8e8">
+      Ryuto
+    </text>
+
+    <text x="881" y="24" text-anchor="end"
+      font-size="11" fill="#bcc0c5">
+      Personal profile
+    </text>
+
+    <!-- Content panel -->
+    <rect x="11" y="45" width="878" height="141" rx="2"
+      fill="url(#main)" stroke="#090a0b"/>
+
+    <rect x="12" y="46" width="876" height="139" rx="2"
+      fill="none" stroke="#5c5e64" opacity=".45"/>
+
+    <!-- Application icon -->
+    <rect x="38" y="70" width="91" height="91" rx="5"
+      fill="url(#icon)" stroke="#8f949a"/>
+
+    <rect x="41" y="73" width="85" height="85" rx="3"
+      fill="none" stroke="#121619"/>
+
+    <rect x="55" y="88" width="57" height="42" rx="4"
+      fill="#adb3ba" stroke="#d5d8db"/>
+
+    <rect x="59" y="92" width="49" height="31" rx="2"
+      fill="url(#screen)" stroke="#111a21"/>
+
+    <path d="M68 99 L75 107 L68 115 M81 115 H98"
+      stroke="#e0e9f0" stroke-width="2.6" fill="none"/>
+
+    <path d="M83 130 V139 M72 140 H95"
+      stroke="#c5c9cc" stroke-width="3"/>
+
+    <!-- Profile information -->
+    <text x="153" y="111" font-size="39"
+      fill="#000000" opacity=".8">
+      Ryuto
+    </text>
+
+    <text x="153" y="109" font-size="39"
+      fill="url(#text)">
+      Ryuto
+    </text>
+
+    <text x="155" y="135" font-size="15" fill="#b6bcc4">
+      Programming, art &amp; technology
+    </text>
+
+    <text x="155" y="155" font-size="12" fill="#92989f">
+      Software, experiments and personal projects.
+    </text>
+
+    <!-- Status bar -->
+    <path d="M11 195 H889" stroke="#090a0b"/>
+    <path d="M11 196 H889" stroke="#66696e" opacity=".35"/>
+
+    <circle cx="22" cy="211" r="3.5"
+      fill="#6bc482" stroke="#a3d6ab"/>
+
+    <text x="33" y="215" font-size="11" fill="#c0c4ca">
+      Working on personal projects
+    </text>
+
+    <text x="879" y="215" text-anchor="end"
+      font-size="11" fill="#979ba1">
+      github.com/RyutoS
+    </text>
+
+  </g>
+</svg>
